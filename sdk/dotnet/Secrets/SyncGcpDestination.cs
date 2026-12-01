@@ -288,6 +288,7 @@ namespace Pulumi.Vault.Secrets
         /// Global KMS key for encryption.
         /// </summary>
         [Output("globalKmsKey")]
+        [Obsolete(@"Deprecated in favor of KmsKeyId for Vault Enterprise 2.2.0+.")]
         public Output<string?> GlobalKmsKey { get; private set; } = null!;
 
         /// <summary>
@@ -339,6 +340,7 @@ namespace Pulumi.Vault.Secrets
         /// Locational KMS keys for encryption.
         /// </summary>
         [Output("locationalKmsKeys")]
+        [Obsolete(@"Deprecated in favor of ReplicaRegions for Vault Enterprise 2.2.0+.")]
         public Output<ImmutableDictionary<string, string>?> LocationalKmsKeys { get; private set; } = null!;
 
         /// <summary>
@@ -374,6 +376,7 @@ namespace Pulumi.Vault.Secrets
         /// Replication locations for secrets.
         /// </summary>
         [Output("replicationLocations")]
+        [Obsolete(@"Deprecated in favor of ReplicaRegions for Vault Enterprise 2.2.0+.")]
         public Output<ImmutableArray<string>> ReplicationLocations { get; private set; } = null!;
 
         /// <summary>
@@ -523,6 +526,7 @@ namespace Pulumi.Vault.Secrets
         /// Global KMS key for encryption.
         /// </summary>
         [Input("globalKmsKey")]
+        [Obsolete(@"Deprecated in favor of KmsKeyId for Vault Enterprise 2.2.0+.")]
         public Input<string>? GlobalKmsKey { get; set; }
 
         /// <summary>
@@ -748,6 +752,7 @@ namespace Pulumi.Vault.Secrets
         /// Global KMS key for encryption.
         /// </summary>
         [Input("globalKmsKey")]
+        [Obsolete(@"Deprecated in favor of KmsKeyId for Vault Enterprise 2.2.0+.")]
         public Input<string>? GlobalKmsKey { get; set; }
 
         /// <summary>

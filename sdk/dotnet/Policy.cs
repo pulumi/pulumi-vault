@@ -56,6 +56,7 @@ namespace Pulumi.Vault
         /// Allow overwriting policies with the same name. Defaults to `True`. This will be removed in the next major release and the default behavior will be not overwrite policies.
         /// </summary>
         [Output("allowOverwrite")]
+        [Obsolete(@"Deprecated. Overwriting pre-existing policies will soon be removed. Use 'terraform import' to manage existing policies.")]
         public Output<bool> AllowOverwrite { get; private set; } = null!;
 
         /// <summary>
@@ -129,6 +130,7 @@ namespace Pulumi.Vault
         /// Allow overwriting policies with the same name. Defaults to `True`. This will be removed in the next major release and the default behavior will be not overwrite policies.
         /// </summary>
         [Input("allowOverwrite")]
+        [Obsolete(@"Deprecated. Overwriting pre-existing policies will soon be removed. Use 'terraform import' to manage existing policies.")]
         public Input<bool>? AllowOverwrite { get; set; }
 
         /// <summary>
@@ -164,6 +166,7 @@ namespace Pulumi.Vault
         /// Allow overwriting policies with the same name. Defaults to `True`. This will be removed in the next major release and the default behavior will be not overwrite policies.
         /// </summary>
         [Input("allowOverwrite")]
+        [Obsolete(@"Deprecated. Overwriting pre-existing policies will soon be removed. Use 'terraform import' to manage existing policies.")]
         public Input<bool>? AllowOverwrite { get; set; }
 
         /// <summary>

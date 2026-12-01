@@ -51,6 +51,7 @@ namespace Pulumi.Vault.Database.Outputs
         /// <summary>
         /// The root credential password used in the connection URL
         /// </summary>
+        [Obsolete(@"Snowflake is ending support for single-factor password authentication by November 2025. Refer to the documentation for more information on migrating to key-pair authentication.")]
         public readonly string? Password;
         /// <summary>
         /// The name of the password policy to use when generating passwords for this database. If not specified, this will use a default policy defined as: 20 characters with at least 1 uppercase, 1 lowercase, 1 number, and 1 dash character.
@@ -178,7 +179,9 @@ namespace Pulumi.Vault.Database.Outputs
             MaxIdleConnections = maxIdleConnections;
             MaxOpenConnections = maxOpenConnections;
             Name = name;
+#pragma warning disable CS0618
             Password = password;
+#pragma warning restore CS0618
             PasswordPolicy = passwordPolicy;
             PasswordWo = passwordWo;
             PasswordWoVersion = passwordWoVersion;

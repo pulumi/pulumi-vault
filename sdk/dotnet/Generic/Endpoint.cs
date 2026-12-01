@@ -103,7 +103,7 @@ namespace Pulumi.Vault.Generic
     /// 
     ///     return new Dictionary&lt;string, object?&gt;
     ///     {
-    ///         ["u1Id"] = u1Entity.WriteData.Apply(writeData =&gt; writeData.Id),
+    ///         ["u1Id"] = u1Entity.WriteData.Apply(writeData =&gt; writeData["id"]),
     ///     };
     /// });
     /// ```
