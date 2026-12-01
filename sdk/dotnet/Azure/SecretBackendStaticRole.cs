@@ -94,6 +94,7 @@ namespace Pulumi.Vault.Azure
         /// Vault reads expiration from Azure.
         /// </summary>
         [Output("expiration")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Vault will always read the expiration from Azure.")]
         public Output<string?> Expiration { get; private set; } = null!;
 
         /// <summary>
@@ -250,6 +251,7 @@ namespace Pulumi.Vault.Azure
         /// Vault reads expiration from Azure.
         /// </summary>
         [Input("expiration")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Vault will always read the expiration from Azure.")]
         public Input<string>? Expiration { get; set; }
 
         [Input("metadata")]
@@ -370,6 +372,7 @@ namespace Pulumi.Vault.Azure
         /// Vault reads expiration from Azure.
         /// </summary>
         [Input("expiration")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Vault will always read the expiration from Azure.")]
         public Input<string>? Expiration { get; set; }
 
         [Input("metadata")]

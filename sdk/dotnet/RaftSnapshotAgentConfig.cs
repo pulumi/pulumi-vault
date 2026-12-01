@@ -187,6 +187,7 @@ namespace Pulumi.Vault
         /// AWS secret access key.
         /// </summary>
         [Output("awsSecretAccessKey")]
+        [Obsolete(@"Use AwsSecretAccessKeyWo instead, which is a write-only attribute that is never stored in state.")]
         public Output<string?> AwsSecretAccessKey { get; private set; } = null!;
 
         /// <summary>

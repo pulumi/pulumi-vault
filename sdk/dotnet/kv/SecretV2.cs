@@ -117,6 +117,7 @@ namespace Pulumi.Vault.kv
         /// so any non-string values returned from Vault are serialized as JSON.
         /// </summary>
         [Output("data")]
+        [Obsolete(@"Deprecated. Will no longer be set on a read.")]
         public Output<ImmutableDictionary<string, string>> Data { get; private set; } = null!;
 
         /// <summary>

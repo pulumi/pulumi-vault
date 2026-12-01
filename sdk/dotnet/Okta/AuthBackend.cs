@@ -163,6 +163,7 @@ namespace Pulumi.Vault.Okta
         /// Exactly one of `OrgName` or `Organization` must be specified.
         /// </summary>
         [Output("organization")]
+        [Obsolete(@"Use OrgName instead")]
         public Output<string> Organization { get; private set; } = null!;
 
         /// <summary>
@@ -177,6 +178,7 @@ namespace Pulumi.Vault.Okta
         /// Conflicts with `ApiToken` and `ApiTokenWo`.
         /// </summary>
         [Output("token")]
+        [Obsolete(@"Use ApiToken instead")]
         public Output<string?> Token { get; private set; } = null!;
 
         /// <summary>
@@ -409,6 +411,7 @@ namespace Pulumi.Vault.Okta
         /// Exactly one of `OrgName` or `Organization` must be specified.
         /// </summary>
         [Input("organization")]
+        [Obsolete(@"Use OrgName instead")]
         public Input<string>? Organization { get; set; }
 
         /// <summary>
@@ -646,6 +649,7 @@ namespace Pulumi.Vault.Okta
         /// Exactly one of `OrgName` or `Organization` must be specified.
         /// </summary>
         [Input("organization")]
+        [Obsolete(@"Use OrgName instead")]
         public Input<string>? Organization { get; set; }
 
         /// <summary>
