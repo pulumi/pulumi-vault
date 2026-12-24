@@ -173,7 +173,7 @@ def get_backend_key(backend: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_backend_key_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
                            key_ref: pulumi.Input[Optional[_builtins.str]] = None,
-                           namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           namespace: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendKeyResult]:
     """
     Reads key data from Vault.

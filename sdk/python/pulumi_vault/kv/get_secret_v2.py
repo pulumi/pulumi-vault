@@ -260,8 +260,8 @@ def get_secret_v2(mount: Optional[_builtins.str] = None,
         version=pulumi.get(__ret__, 'version'))
 def get_secret_v2_output(mount: pulumi.Input[Optional[_builtins.str]] = None,
                          name: pulumi.Input[Optional[_builtins.str]] = None,
-                         namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         version: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                         namespace: pulumi.Input[Optional[_builtins.str]] = None,
+                         version: pulumi.Input[Optional[_builtins.int]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecretV2Result]:
     """
     Reads a KV-V2 secret from a given path in Vault.

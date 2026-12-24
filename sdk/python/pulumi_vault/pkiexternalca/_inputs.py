@@ -60,7 +60,7 @@ class SecretBackendOrderCertificateTimeoutsArgs:
 
 
 class GetSecretBackendOrderChallengeTimeoutsArgsDict(TypedDict):
-    read: NotRequired[_builtins.str]
+    read: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The maximum duration to wait for the order to reach the
     `awaiting-challenge-fulfillment` or `completed` state. Must be a string that can be
@@ -71,9 +71,9 @@ class GetSecretBackendOrderChallengeTimeoutsArgsDict(TypedDict):
 @pulumi.input_type
 class GetSecretBackendOrderChallengeTimeoutsArgs:
     def __init__(__self__, *,
-                 read: Optional[_builtins.str] = None):
+                 read: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str read: The maximum duration to wait for the order to reach the
+        :param pulumi.Input[_builtins.str] read: The maximum duration to wait for the order to reach the
                `awaiting-challenge-fulfillment` or `completed` state. Must be a string that can be
                [parsed as a duration](https://pkg.go.dev/time#ParseDuration) such as `"30s"` or `"5m"`.
                Defaults to `60s`. The order status is polled every 2 seconds until this duration elapses.
@@ -83,7 +83,7 @@ class GetSecretBackendOrderChallengeTimeoutsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def read(self) -> Optional[_builtins.str]:
+    def read(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The maximum duration to wait for the order to reach the
         `awaiting-challenge-fulfillment` or `completed` state. Must be a string that can be
@@ -93,7 +93,7 @@ class GetSecretBackendOrderChallengeTimeoutsArgs:
         return pulumi.get(self, "read")
 
     @read.setter
-    def read(self, value: Optional[_builtins.str]):
+    def read(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "read", value)
 
 

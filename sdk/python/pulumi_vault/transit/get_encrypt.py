@@ -169,12 +169,12 @@ def get_encrypt(backend: Optional[_builtins.str] = None,
         padding_scheme=pulumi.get(__ret__, 'padding_scheme'),
         plaintext=pulumi.get(__ret__, 'plaintext'))
 def get_encrypt_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                       context: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       hash_algorithm: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       context: pulumi.Input[Optional[_builtins.str]] = None,
+                       hash_algorithm: pulumi.Input[Optional[_builtins.str]] = None,
                        key: pulumi.Input[Optional[_builtins.str]] = None,
-                       key_version: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                       namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       padding_scheme: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       key_version: pulumi.Input[Optional[_builtins.int]] = None,
+                       namespace: pulumi.Input[Optional[_builtins.str]] = None,
+                       padding_scheme: pulumi.Input[Optional[_builtins.str]] = None,
                        plaintext: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEncryptResult]:
     """

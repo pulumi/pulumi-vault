@@ -117,7 +117,7 @@ def get_static_access_credentials(backend: Optional[_builtins.str] = None,
         secret_key=pulumi.get(__ret__, 'secret_key'))
 def get_static_access_credentials_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
                                          name: pulumi.Input[Optional[_builtins.str]] = None,
-                                         namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                         namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetStaticAccessCredentialsResult]:
     """
     Use this data source to access information about an existing resource.

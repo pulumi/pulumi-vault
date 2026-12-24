@@ -177,7 +177,7 @@ def get_kms_verify_output(digest: pulumi.Input[Optional[_builtins.str]] = None,
                           key_name: pulumi.Input[Optional[_builtins.str]] = None,
                           key_version: pulumi.Input[Optional[_builtins.int]] = None,
                           mount: pulumi.Input[Optional[_builtins.str]] = None,
-                          namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          namespace: pulumi.Input[Optional[_builtins.str]] = None,
                           signature: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKmsVerifyResult]:
     """

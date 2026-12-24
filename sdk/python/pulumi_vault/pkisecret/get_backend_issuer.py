@@ -324,12 +324,12 @@ def get_backend_issuer(backend: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'),
         usage=pulumi.get(__ret__, 'usage'))
 def get_backend_issuer_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                              disable_critical_extension_checks: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                              disable_name_checks: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                              disable_name_constraint_checks: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                              disable_path_length_checks: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
+                              disable_critical_extension_checks: pulumi.Input[Optional[_builtins.bool]] = None,
+                              disable_name_checks: pulumi.Input[Optional[_builtins.bool]] = None,
+                              disable_name_constraint_checks: pulumi.Input[Optional[_builtins.bool]] = None,
+                              disable_path_length_checks: pulumi.Input[Optional[_builtins.bool]] = None,
                               issuer_ref: pulumi.Input[Optional[_builtins.str]] = None,
-                              namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                              namespace: pulumi.Input[Optional[_builtins.str]] = None,
                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendIssuerResult]:
     """
     Reads issuer data from Vault.

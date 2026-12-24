@@ -128,8 +128,8 @@ def get_auth_backend_role_id(backend: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'),
         role_id=pulumi.get(__ret__, 'role_id'),
         role_name=pulumi.get(__ret__, 'role_name'))
-def get_auth_backend_role_id_output(backend: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                    namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_auth_backend_role_id_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
+                                    namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                     role_name: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAuthBackendRoleIdResult]:
     """

@@ -340,10 +340,10 @@ def get_secret_backend_order_challenge(challenge_type: Optional[_builtins.str] =
 def get_secret_backend_order_challenge_output(challenge_type: pulumi.Input[Optional[_builtins.str]] = None,
                                               identifier: pulumi.Input[Optional[_builtins.str]] = None,
                                               mount: pulumi.Input[Optional[_builtins.str]] = None,
-                                              namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                              namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                               order_id: pulumi.Input[Optional[_builtins.str]] = None,
                                               role_name: pulumi.Input[Optional[_builtins.str]] = None,
-                                              timeouts: pulumi.Input[Optional[Optional[Union['GetSecretBackendOrderChallengeTimeoutsArgs', 'GetSecretBackendOrderChallengeTimeoutsArgsDict', 'outputs.GetSecretBackendOrderChallengeTimeoutsResult']]]] = None,
+                                              timeouts: pulumi.Input[Optional[Union['GetSecretBackendOrderChallengeTimeoutsArgs', 'GetSecretBackendOrderChallengeTimeoutsArgsDict', 'outputs.GetSecretBackendOrderChallengeTimeoutsResult']]] = None,
                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecretBackendOrderChallengeResult]:
     """
     Retrieves ACME challenge details for a specific identifier in an order. This data source provides the information needed to fulfill ACME challenges (HTTP-01, DNS-01, or TLS-ALPN-01) for domain validation.

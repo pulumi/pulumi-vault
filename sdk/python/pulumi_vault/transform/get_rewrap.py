@@ -258,16 +258,16 @@ def get_rewrap(batch_inputs: Optional[Sequence[Mapping[str, _builtins.str]]] = N
         transformation=pulumi.get(__ret__, 'transformation'),
         tweak=pulumi.get(__ret__, 'tweak'),
         value=pulumi.get(__ret__, 'value'))
-def get_rewrap_output(batch_inputs: pulumi.Input[Optional[Optional[Sequence[Mapping[str, _builtins.str]]]]] = None,
-                      decode_transformation: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      decode_tweak: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      encoded_value: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_rewrap_output(batch_inputs: pulumi.Input[Optional[Sequence[pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]]]] = None,
+                      decode_transformation: pulumi.Input[Optional[_builtins.str]] = None,
+                      decode_tweak: pulumi.Input[Optional[_builtins.str]] = None,
+                      encoded_value: pulumi.Input[Optional[_builtins.str]] = None,
+                      namespace: pulumi.Input[Optional[_builtins.str]] = None,
                       path: pulumi.Input[Optional[_builtins.str]] = None,
                       role_name: pulumi.Input[Optional[_builtins.str]] = None,
-                      transformation: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      tweak: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      value: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                      transformation: pulumi.Input[Optional[_builtins.str]] = None,
+                      tweak: pulumi.Input[Optional[_builtins.str]] = None,
+                      value: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRewrapResult]:
     """
     This data source supports the "/transform/rewrap/{role_name}" Vault endpoint.

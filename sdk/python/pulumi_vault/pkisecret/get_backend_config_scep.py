@@ -234,8 +234,8 @@ def get_backend_config_scep(backend: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'),
         restrict_ca_chain_to_issuer=pulumi.get(__ret__, 'restrict_ca_chain_to_issuer'))
 def get_backend_config_scep_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                                   log_level: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   log_level: pulumi.Input[Optional[_builtins.str]] = None,
+                                   namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendConfigScepResult]:
     """
     Reads the PKI SCEP configuration from Vault Enterprise.

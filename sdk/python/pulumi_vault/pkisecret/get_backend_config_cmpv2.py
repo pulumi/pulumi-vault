@@ -189,8 +189,8 @@ def get_backend_config_cmpv2(backend: Optional[_builtins.str] = None,
         last_updated=pulumi.get(__ret__, 'last_updated'),
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_backend_config_cmpv2_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                                    disabled_validations: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                                    namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                    disabled_validations: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                                    namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendConfigCmpv2Result]:
     """
     Reads the PKI CMPv2 configuration from Vault Enterprise.

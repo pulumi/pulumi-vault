@@ -156,7 +156,7 @@ def get_dynamic_credentials(mount: Optional[_builtins.str] = None,
         role_name=pulumi.get(__ret__, 'role_name'),
         username=pulumi.get(__ret__, 'username'))
 def get_dynamic_credentials_output(mount: pulumi.Input[Optional[_builtins.str]] = None,
-                                   namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                    role_name: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDynamicCredentialsResult]:
     """

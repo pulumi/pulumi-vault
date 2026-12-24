@@ -140,7 +140,7 @@ def get_oidc_public_keys(name: Optional[_builtins.str] = None,
         name=pulumi.get(__ret__, 'name'),
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_oidc_public_keys_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOidcPublicKeysResult]:
     """
     Reads well known public keys from an OIDC Provider provisioned in Vault.

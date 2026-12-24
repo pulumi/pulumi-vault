@@ -158,7 +158,7 @@ def get_backend_issuers(backend: Optional[_builtins.str] = None,
         keys=pulumi.get(__ret__, 'keys'),
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_backend_issuers_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                               namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendIssuersResult]:
     """
     Lists all issuers under a particular mount.
