@@ -346,15 +346,15 @@ def get_access_credentials(backend: Optional[_builtins.str] = None,
         tenant_id=pulumi.get(__ret__, 'tenant_id'),
         validate_creds=pulumi.get(__ret__, 'validate_creds'))
 def get_access_credentials_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                                  environment: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  max_cred_validation_seconds: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                  namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  num_seconds_between_tests: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                  num_sequential_successes: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                                  environment: pulumi.Input[Optional[_builtins.str]] = None,
+                                  max_cred_validation_seconds: pulumi.Input[Optional[_builtins.int]] = None,
+                                  namespace: pulumi.Input[Optional[_builtins.str]] = None,
+                                  num_seconds_between_tests: pulumi.Input[Optional[_builtins.int]] = None,
+                                  num_sequential_successes: pulumi.Input[Optional[_builtins.int]] = None,
                                   role: pulumi.Input[Optional[_builtins.str]] = None,
-                                  subscription_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  tenant_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  validate_creds: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
+                                  subscription_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                  tenant_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                  validate_creds: pulumi.Input[Optional[_builtins.bool]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAccessCredentialsResult]:
     """
     Reads Azure credentials from an Azure secret backend in Vault.

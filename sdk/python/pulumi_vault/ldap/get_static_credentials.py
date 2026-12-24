@@ -176,7 +176,7 @@ def get_static_credentials(mount: Optional[_builtins.str] = None,
         ttl=pulumi.get(__ret__, 'ttl'),
         username=pulumi.get(__ret__, 'username'))
 def get_static_credentials_output(mount: pulumi.Input[Optional[_builtins.str]] = None,
-                                  namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                   role_name: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetStaticCredentialsResult]:
     """

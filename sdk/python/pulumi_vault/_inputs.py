@@ -2438,39 +2438,39 @@ class ProviderHeaderArgs:
 
 
 class GetPolicyDocumentRuleArgsDict(TypedDict):
-    capabilities: Sequence[_builtins.str]
+    capabilities: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     A list of capabilities that this rule apply to `path`. For example, ["read", "write"].
     """
-    path: _builtins.str
+    path: pulumi.Input[_builtins.str]
     """
     A path in Vault that this rule applies to.
     """
-    allowed_parameters: NotRequired[Sequence['GetPolicyDocumentRuleAllowedParameterArgsDict']]
+    allowed_parameters: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleAllowedParameterArgsDict']]]]]
     """
     Whitelists a list of keys and values that are permitted on the given path. See Parameters below.
     """
-    denied_parameters: NotRequired[Sequence['GetPolicyDocumentRuleDeniedParameterArgsDict']]
+    denied_parameters: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleDeniedParameterArgsDict']]]]]
     """
     Blacklists a list of parameter and values. Any values specified here take precedence over `allowed_parameter`. See Parameters below.
     """
-    description: NotRequired[_builtins.str]
+    description: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Description of the rule. Will be added as a comment to rendered rule.
     """
-    max_wrapping_ttl: NotRequired[_builtins.str]
+    max_wrapping_ttl: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The maximum allowed TTL that clients can specify for a wrapped response.
     """
-    min_wrapping_ttl: NotRequired[_builtins.str]
+    min_wrapping_ttl: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The minimum allowed TTL that clients can specify for a wrapped response.
     """
-    required_parameters: NotRequired[Sequence[_builtins.str]]
+    required_parameters: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of parameters that must be specified.
     """
-    subscribe_event_types: NotRequired[Sequence[_builtins.str]]
+    subscribe_event_types: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of event types to subscribe to when using `subscribe` capability.
     """
@@ -2478,25 +2478,25 @@ class GetPolicyDocumentRuleArgsDict(TypedDict):
 @pulumi.input_type
 class GetPolicyDocumentRuleArgs:
     def __init__(__self__, *,
-                 capabilities: Sequence[_builtins.str],
-                 path: _builtins.str,
-                 allowed_parameters: Optional[Sequence['GetPolicyDocumentRuleAllowedParameterArgs']] = None,
-                 denied_parameters: Optional[Sequence['GetPolicyDocumentRuleDeniedParameterArgs']] = None,
-                 description: Optional[_builtins.str] = None,
-                 max_wrapping_ttl: Optional[_builtins.str] = None,
-                 min_wrapping_ttl: Optional[_builtins.str] = None,
-                 required_parameters: Optional[Sequence[_builtins.str]] = None,
-                 subscribe_event_types: Optional[Sequence[_builtins.str]] = None):
+                 capabilities: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 path: pulumi.Input[_builtins.str],
+                 allowed_parameters: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleAllowedParameterArgs']]]] = None,
+                 denied_parameters: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleDeniedParameterArgs']]]] = None,
+                 description: pulumi.Input[Optional[_builtins.str]] = None,
+                 max_wrapping_ttl: pulumi.Input[Optional[_builtins.str]] = None,
+                 min_wrapping_ttl: pulumi.Input[Optional[_builtins.str]] = None,
+                 required_parameters: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 subscribe_event_types: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] capabilities: A list of capabilities that this rule apply to `path`. For example, ["read", "write"].
-        :param _builtins.str path: A path in Vault that this rule applies to.
-        :param Sequence['GetPolicyDocumentRuleAllowedParameterArgs'] allowed_parameters: Whitelists a list of keys and values that are permitted on the given path. See Parameters below.
-        :param Sequence['GetPolicyDocumentRuleDeniedParameterArgs'] denied_parameters: Blacklists a list of parameter and values. Any values specified here take precedence over `allowed_parameter`. See Parameters below.
-        :param _builtins.str description: Description of the rule. Will be added as a comment to rendered rule.
-        :param _builtins.str max_wrapping_ttl: The maximum allowed TTL that clients can specify for a wrapped response.
-        :param _builtins.str min_wrapping_ttl: The minimum allowed TTL that clients can specify for a wrapped response.
-        :param Sequence[_builtins.str] required_parameters: A list of parameters that must be specified.
-        :param Sequence[_builtins.str] subscribe_event_types: A list of event types to subscribe to when using `subscribe` capability.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] capabilities: A list of capabilities that this rule apply to `path`. For example, ["read", "write"].
+        :param pulumi.Input[_builtins.str] path: A path in Vault that this rule applies to.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPolicyDocumentRuleAllowedParameterArgs']]] allowed_parameters: Whitelists a list of keys and values that are permitted on the given path. See Parameters below.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPolicyDocumentRuleDeniedParameterArgs']]] denied_parameters: Blacklists a list of parameter and values. Any values specified here take precedence over `allowed_parameter`. See Parameters below.
+        :param pulumi.Input[_builtins.str] description: Description of the rule. Will be added as a comment to rendered rule.
+        :param pulumi.Input[_builtins.str] max_wrapping_ttl: The maximum allowed TTL that clients can specify for a wrapped response.
+        :param pulumi.Input[_builtins.str] min_wrapping_ttl: The minimum allowed TTL that clients can specify for a wrapped response.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] required_parameters: A list of parameters that must be specified.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] subscribe_event_types: A list of event types to subscribe to when using `subscribe` capability.
         """
         pulumi.set(__self__, "capabilities", capabilities)
         pulumi.set(__self__, "path", path)
@@ -2517,119 +2517,119 @@ class GetPolicyDocumentRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def capabilities(self) -> Sequence[_builtins.str]:
+    def capabilities(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         A list of capabilities that this rule apply to `path`. For example, ["read", "write"].
         """
         return pulumi.get(self, "capabilities")
 
     @capabilities.setter
-    def capabilities(self, value: Sequence[_builtins.str]):
+    def capabilities(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "capabilities", value)
 
     @_builtins.property
     @pulumi.getter
-    def path(self) -> _builtins.str:
+    def path(self) -> pulumi.Input[_builtins.str]:
         """
         A path in Vault that this rule applies to.
         """
         return pulumi.get(self, "path")
 
     @path.setter
-    def path(self, value: _builtins.str):
+    def path(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "path", value)
 
     @_builtins.property
     @pulumi.getter(name="allowedParameters")
-    def allowed_parameters(self) -> Optional[Sequence['GetPolicyDocumentRuleAllowedParameterArgs']]:
+    def allowed_parameters(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleAllowedParameterArgs']]]]:
         """
         Whitelists a list of keys and values that are permitted on the given path. See Parameters below.
         """
         return pulumi.get(self, "allowed_parameters")
 
     @allowed_parameters.setter
-    def allowed_parameters(self, value: Optional[Sequence['GetPolicyDocumentRuleAllowedParameterArgs']]):
+    def allowed_parameters(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleAllowedParameterArgs']]]]):
         pulumi.set(self, "allowed_parameters", value)
 
     @_builtins.property
     @pulumi.getter(name="deniedParameters")
-    def denied_parameters(self) -> Optional[Sequence['GetPolicyDocumentRuleDeniedParameterArgs']]:
+    def denied_parameters(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleDeniedParameterArgs']]]]:
         """
         Blacklists a list of parameter and values. Any values specified here take precedence over `allowed_parameter`. See Parameters below.
         """
         return pulumi.get(self, "denied_parameters")
 
     @denied_parameters.setter
-    def denied_parameters(self, value: Optional[Sequence['GetPolicyDocumentRuleDeniedParameterArgs']]):
+    def denied_parameters(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyDocumentRuleDeniedParameterArgs']]]]):
         pulumi.set(self, "denied_parameters", value)
 
     @_builtins.property
     @pulumi.getter
-    def description(self) -> Optional[_builtins.str]:
+    def description(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Description of the rule. Will be added as a comment to rendered rule.
         """
         return pulumi.get(self, "description")
 
     @description.setter
-    def description(self, value: Optional[_builtins.str]):
+    def description(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "description", value)
 
     @_builtins.property
     @pulumi.getter(name="maxWrappingTtl")
-    def max_wrapping_ttl(self) -> Optional[_builtins.str]:
+    def max_wrapping_ttl(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The maximum allowed TTL that clients can specify for a wrapped response.
         """
         return pulumi.get(self, "max_wrapping_ttl")
 
     @max_wrapping_ttl.setter
-    def max_wrapping_ttl(self, value: Optional[_builtins.str]):
+    def max_wrapping_ttl(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "max_wrapping_ttl", value)
 
     @_builtins.property
     @pulumi.getter(name="minWrappingTtl")
-    def min_wrapping_ttl(self) -> Optional[_builtins.str]:
+    def min_wrapping_ttl(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The minimum allowed TTL that clients can specify for a wrapped response.
         """
         return pulumi.get(self, "min_wrapping_ttl")
 
     @min_wrapping_ttl.setter
-    def min_wrapping_ttl(self, value: Optional[_builtins.str]):
+    def min_wrapping_ttl(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "min_wrapping_ttl", value)
 
     @_builtins.property
     @pulumi.getter(name="requiredParameters")
-    def required_parameters(self) -> Optional[Sequence[_builtins.str]]:
+    def required_parameters(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of parameters that must be specified.
         """
         return pulumi.get(self, "required_parameters")
 
     @required_parameters.setter
-    def required_parameters(self, value: Optional[Sequence[_builtins.str]]):
+    def required_parameters(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "required_parameters", value)
 
     @_builtins.property
     @pulumi.getter(name="subscribeEventTypes")
-    def subscribe_event_types(self) -> Optional[Sequence[_builtins.str]]:
+    def subscribe_event_types(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of event types to subscribe to when using `subscribe` capability.
         """
         return pulumi.get(self, "subscribe_event_types")
 
     @subscribe_event_types.setter
-    def subscribe_event_types(self, value: Optional[Sequence[_builtins.str]]):
+    def subscribe_event_types(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "subscribe_event_types", value)
 
 
 class GetPolicyDocumentRuleAllowedParameterArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     Name of permitted key.
     """
-    values: Sequence[_builtins.str]
+    values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     A list of values what are permitted by policy rule.
     """
@@ -2637,46 +2637,46 @@ class GetPolicyDocumentRuleAllowedParameterArgsDict(TypedDict):
 @pulumi.input_type
 class GetPolicyDocumentRuleAllowedParameterArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 values: Sequence[_builtins.str]):
+                 key: pulumi.Input[_builtins.str],
+                 values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str key: Name of permitted key.
-        :param Sequence[_builtins.str] values: A list of values what are permitted by policy rule.
+        :param pulumi.Input[_builtins.str] key: Name of permitted key.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] values: A list of values what are permitted by policy rule.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "values", values)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         Name of permitted key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def values(self) -> Sequence[_builtins.str]:
+    def values(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         A list of values what are permitted by policy rule.
         """
         return pulumi.get(self, "values")
 
     @values.setter
-    def values(self, value: Sequence[_builtins.str]):
+    def values(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "values", value)
 
 
 class GetPolicyDocumentRuleDeniedParameterArgsDict(TypedDict):
-    key: _builtins.str
+    key: pulumi.Input[_builtins.str]
     """
     Name of denied key.
     """
-    values: Sequence[_builtins.str]
+    values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     A list of values what are denied by policy rule.
     """
@@ -2684,37 +2684,37 @@ class GetPolicyDocumentRuleDeniedParameterArgsDict(TypedDict):
 @pulumi.input_type
 class GetPolicyDocumentRuleDeniedParameterArgs:
     def __init__(__self__, *,
-                 key: _builtins.str,
-                 values: Sequence[_builtins.str]):
+                 key: pulumi.Input[_builtins.str],
+                 values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str key: Name of denied key.
-        :param Sequence[_builtins.str] values: A list of values what are denied by policy rule.
+        :param pulumi.Input[_builtins.str] key: Name of denied key.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] values: A list of values what are denied by policy rule.
         """
         pulumi.set(__self__, "key", key)
         pulumi.set(__self__, "values", values)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         """
         Name of denied key.
         """
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def values(self) -> Sequence[_builtins.str]:
+    def values(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         A list of values what are denied by policy rule.
         """
         return pulumi.get(self, "values")
 
     @values.setter
-    def values(self, value: Sequence[_builtins.str]):
+    def values(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "values", value)
 
 

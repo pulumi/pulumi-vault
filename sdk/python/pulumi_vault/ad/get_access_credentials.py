@@ -156,7 +156,7 @@ def get_access_credentials(backend: Optional[_builtins.str] = None,
         role=pulumi.get(__ret__, 'role'),
         username=pulumi.get(__ret__, 'username'))
 def get_access_credentials_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                                  namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                   role: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAccessCredentialsResult]:
     """

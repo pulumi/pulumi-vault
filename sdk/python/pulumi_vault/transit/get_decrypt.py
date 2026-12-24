@@ -169,11 +169,11 @@ def get_decrypt(backend: Optional[_builtins.str] = None,
         plaintext=pulumi.get(__ret__, 'plaintext'))
 def get_decrypt_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
                        ciphertext: pulumi.Input[Optional[_builtins.str]] = None,
-                       context: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       hash_algorithm: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       context: pulumi.Input[Optional[_builtins.str]] = None,
+                       hash_algorithm: pulumi.Input[Optional[_builtins.str]] = None,
                        key: pulumi.Input[Optional[_builtins.str]] = None,
-                       namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       padding_scheme: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       namespace: pulumi.Input[Optional[_builtins.str]] = None,
+                       padding_scheme: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDecryptResult]:
     """
     This is a data source which can be used to decrypt ciphertext using a Vault Transit key.

@@ -218,7 +218,7 @@ def get_backend_config_est(backend: Optional[_builtins.str] = None,
         last_updated=pulumi.get(__ret__, 'last_updated'),
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_backend_config_est_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                                  namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendConfigEstResult]:
     """
     Reads the PKI EST configuration from Vault Enterprise.

@@ -106,7 +106,7 @@ def get_wrapping_key(mount: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'),
         public_key=pulumi.get(__ret__, 'public_key'))
 def get_wrapping_key_output(mount: pulumi.Input[Optional[_builtins.str]] = None,
-                            namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            namespace: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWrappingKeyResult]:
     """
     Reads the public wrapping key of a Transit secrets engine mount. Use it to wrap key material

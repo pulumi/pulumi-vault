@@ -158,7 +158,7 @@ def get_backend_keys(backend: Optional[_builtins.str] = None,
         keys=pulumi.get(__ret__, 'keys'),
         namespace=pulumi.get(__ret__, 'namespace'))
 def get_backend_keys_output(backend: pulumi.Input[Optional[_builtins.str]] = None,
-                            namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            namespace: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendKeysResult]:
     """
     Lists all keys under a particular mount.

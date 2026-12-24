@@ -131,8 +131,8 @@ def get_plugin_runtimes(namespace: Optional[_builtins.str] = None,
         namespace=pulumi.get(__ret__, 'namespace'),
         runtimes=pulumi.get(__ret__, 'runtimes'),
         type=pulumi.get(__ret__, 'type'))
-def get_plugin_runtimes_output(namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_plugin_runtimes_output(namespace: pulumi.Input[Optional[_builtins.str]] = None,
+                               type: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPluginRuntimesResult]:
     """
     Lists plugin runtimes registered in Vault's plugin runtimes catalog.

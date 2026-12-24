@@ -228,16 +228,16 @@ def get_secret_backend_sign(cert_type: Optional[_builtins.str] = None,
         signed_key=pulumi.get(__ret__, 'signed_key'),
         ttl=pulumi.get(__ret__, 'ttl'),
         valid_principals=pulumi.get(__ret__, 'valid_principals'))
-def get_secret_backend_sign_output(cert_type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   critical_options: pulumi.Input[Optional[Optional[Mapping[str, _builtins.str]]]] = None,
-                                   extensions: pulumi.Input[Optional[Optional[Mapping[str, _builtins.str]]]] = None,
-                                   key_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_secret_backend_sign_output(cert_type: pulumi.Input[Optional[_builtins.str]] = None,
+                                   critical_options: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                                   extensions: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                                   key_id: pulumi.Input[Optional[_builtins.str]] = None,
                                    name: pulumi.Input[Optional[_builtins.str]] = None,
-                                   namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                    path: pulumi.Input[Optional[_builtins.str]] = None,
                                    public_key: pulumi.Input[Optional[_builtins.str]] = None,
-                                   ttl: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   valid_principals: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   ttl: pulumi.Input[Optional[_builtins.str]] = None,
+                                   valid_principals: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecretBackendSignResult]:
     """
     This is a data source which can be used to sign an SSH public key
